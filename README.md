@@ -125,10 +125,8 @@ The project compares four defence configurations against NoSQL injection attacks
 
 ## 6. Requirements
 
-- Python 3.10 or newer (3.11 or 3.12 recommended)
+- Python 3.10 or newer
 - Docker Desktop (Windows/macOS) or Docker Engine (Linux), with **the Docker engine running**; on Windows, WSL2 must be enabled
-- About 2 GB of free disk space
-- Tested on: **TODO: OS, Python version, Docker version, MongoDB image version, CPU/RAM**
 
 ## 7. Quick start
 
