@@ -22,7 +22,7 @@ The project compares four defence configurations against NoSQL injection attacks
 12. [Reproducibility notes](#12-reproducibility-notes)
 13. [Known limitations](#13-known-limitations)
 14. [Troubleshooting](#14-troubleshooting)
-15. 14. [References](#15-references)
+15. [References](#15-references)
 
 ---
 
