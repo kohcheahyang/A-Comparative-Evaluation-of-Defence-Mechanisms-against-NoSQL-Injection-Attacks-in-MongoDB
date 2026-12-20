@@ -245,7 +245,7 @@ The full analysis and discussion are in the project report: **TODO: link or file
 | Port 27017 or 5000 already in use | Stop the other service or change the port mapping. |
 
 
-## 14. References
+## 15. References
 
 Academic papers, research publications, and scholarly sources referenced throughout this project.
 References are listed in [`docs/REFERENCES/`](docs/REFERENCES/)
