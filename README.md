@@ -24,9 +24,6 @@ The project compares four defence configurations against NoSQL injection attacks
 12. [Reproducibility notes](#12-reproducibility-notes)
 13. [Known limitations](#13-known-limitations)
 14. [Troubleshooting](#14-troubleshooting)
-15. [Team](#15-team)
-16. [References](#16-references)
-17. [License](#17-license)
 
 ---
 
@@ -168,7 +165,7 @@ Invoke-RestMethod http://127.0.0.1:5000/health     # should return ok = True
 Run these in the second terminal, with MongoDB and the app running.
 
 ```powershell
-# Smoke test first (a few minutes): confirms everything works end to end
+# (Optional) Smoke test first (a few minutes): confirms everything works end to end
 python -m experiments.run_attacks --repeats 1
 python -m experiments.run_benchmark --sizes 10000 --concurrency 1 --requests 100 --runs 2
 
@@ -177,9 +174,7 @@ python -m experiments.run_attacks --repeats 3
 
 # Performance experiment (randomised configuration order, CPU/memory sampled)
 python -m experiments.run_benchmark --sizes 10000 50000 100000 --concurrency 1 8 --requests 600 --runs 10
-
-# (Optional) validator on a public labelled dataset you downloaded
-python -m experiments.dataset_eval --csv data.csv --payload-col <column> --label-col <column> --malicious-values <values>
+Note: This might take few hours
 
 # Statistical analysis, then tables and figures (generated only from the raw CSV files)
 python -m experiments.stats
@@ -209,9 +204,6 @@ All files are written to `results/` (figures in `results/figures/`).
 
 Screenshots of the actual runs are stored in [`screenshots/`](screenshots/) and listed in [`docs/EVIDENCE_CHECKLIST.md`](docs/EVIDENCE_CHECKLIST.md): MongoDB and app running, seeding output, unit tests, attack and benchmark terminal output, summary tables, generated figures, and the environment file.
 
-- Demo video (optional): **TODO: add link, or remove this line**
-- Commit used for the reported results: **TODO: commit hash**
-- Date and time of the reported run: **TODO**
 
 All numbers in the report come from the files in `results/` and match the screenshots.
 
@@ -256,20 +248,4 @@ The full analysis and discussion are in the project report: **TODO: link or file
 | Experiments cannot reach the app | The server must be running in another terminal on `127.0.0.1:5000`; check `/health`. |
 | Port 27017 or 5000 already in use | Stop the other service or change the port mapping. |
 
-## 15. Team
 
-| Name | Student ID | Main contribution |
-|---|---|---|
-| TODO | TODO | TODO |
-| TODO | TODO | TODO |
-| TODO | TODO | TODO |
-
-Contributions must reflect the actual work done (see the group contribution table in the report).
-
-## 16. References
-
-**TODO:** list the main sources used for the attack classes, the study design and the datasets, in the same IEEE format as the report. Examples to verify before listing: OWASP Web Security Testing Guide, "Testing for NoSQL Injection"; the controlled-experiment design of Ajasa et al. (*Future Internet*, 2025); the MongoDB injection dataset of Rameshwar et al. (*Data in Brief*, 2024).
-
-## 17. License
-
-Released under the MIT License (see `LICENSE`). Cite MongoDB, Flask, PyMongo and any dataset or paper you reuse.
