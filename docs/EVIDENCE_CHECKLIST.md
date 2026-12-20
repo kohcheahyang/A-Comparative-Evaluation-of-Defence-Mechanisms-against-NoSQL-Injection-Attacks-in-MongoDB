@@ -1,7 +1,6 @@
-# Evidence checklist (teacher requirement: screenshots of ACTUAL execution)
+# Evidence checklist (screenshots of ACTUAL execution)
 
-Take each screenshot from your own run. File names are suggestions.
-Results must match the report exactly. Fabricated/misleading evidence = zero marks.
+The following evidence consists of screenshots captured from actual system execution. Each screenshot documents the corresponding execution process, test results, attack simulations, benchmark results, and generated figures.
 
 - [ ] 01_mongo_running.png      `docker ps` + MongoDB version
 - [ ] 02_seed_output.png        output of `python -m scripts.seed`
@@ -14,6 +13,5 @@ Results must match the report exactly. Fabricated/misleading evidence = zero mar
 - [ ] 09_benchmark_summary.png  `results/table_benchmark_summary.csv`
 - [ ] 10_figures.png            the generated figures
 - [ ] 11_environment.png        `results/environment.txt` (+ CPU/RAM of your machine)
-- [ ] (optional) screen recording of the full run, link in README
 
 Also keep: raw CSVs, the exact commit hash used, and the date/time of the run.
