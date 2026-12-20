@@ -22,6 +22,7 @@ The project compares four defence configurations against NoSQL injection attacks
 12. [Reproducibility notes](#12-reproducibility-notes)
 13. [Known limitations](#13-known-limitations)
 14. [Troubleshooting](#14-troubleshooting)
+15. 14. [References](#15-references)
 
 ---
 
@@ -244,3 +245,7 @@ The full analysis and discussion are in the project report: **TODO: link or file
 | Port 27017 or 5000 already in use | Stop the other service or change the port mapping. |
 
 
+## 14. References
+
+Academic papers, research publications, and scholarly sources referenced throughout this project.
+References are listed in [`docs/REFERENCES/`](docs/REFERENCES/)
