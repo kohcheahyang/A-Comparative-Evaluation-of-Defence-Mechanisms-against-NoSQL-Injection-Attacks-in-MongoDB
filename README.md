@@ -1,7 +1,5 @@
 # A Comparative Evaluation of Defence Mechanisms against NoSQL Injection Attacks in MongoDB
 
-Code, data-generation scripts and experiment scripts for the SEG2102 Database Management Systems final assessment (Sunway University, September 2026 session).
-
 The project compares four defence configurations against NoSQL injection attacks on MongoDB, measuring **security effectiveness** (attack success rate, false-positive rate) and **cost** (latency, throughput, CPU and memory) under identical, seeded conditions.
 
 > **Safety notice.** The demo shop in `app/` is *deliberately vulnerable*. It binds to `127.0.0.1` only and uses laboratory credentials. Run it only on your own machine for this study. Never expose it to a network, and never test systems you do not own.
