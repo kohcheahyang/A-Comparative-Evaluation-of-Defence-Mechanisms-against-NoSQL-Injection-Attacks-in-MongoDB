@@ -1,0 +1,6 @@
+category,none,rbac,validation,combined
+auth_bypass,100.0,100.0,0.0,0.0
+data_destruction,100.0,0.0,0.0,0.0
+data_disclosure,100.0,100.0,0.0,0.0
+js_injection,100.0,100.0,0.0,0.0
+privilege_escalation,100.0,100.0,0.0,0.0

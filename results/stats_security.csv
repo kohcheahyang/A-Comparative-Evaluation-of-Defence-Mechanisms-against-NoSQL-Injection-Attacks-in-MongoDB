@@ -1,0 +1,5 @@
+config,attacks_successful,attacks_total,success_pct,wilson_lo,wilson_hi,false_positives,benign_total,fp_pct,fp_wilson_lo,fp_wilson_hi,blocked_vs_baseline,worse_than_baseline,mcnemar_exact_p
+none,13,13,100.0,77.1898,100.0,1,28,3.5714,0.6332,17.7126,,,
+rbac,11,13,84.6154,57.7648,95.6743,1,28,3.5714,0.6332,17.7126,2.0,0.0,0.5
+validation,0,13,0.0,0.0,22.8102,4,28,14.2857,5.6989,31.4902,13.0,0.0,0.0002
+combined,0,13,0.0,0.0,22.8102,4,28,14.2857,5.6989,31.4902,13.0,0.0,0.0002

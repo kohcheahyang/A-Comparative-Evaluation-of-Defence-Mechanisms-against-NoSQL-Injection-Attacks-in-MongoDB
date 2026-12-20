@@ -1,0 +1,17 @@
+date=2026-12-18T02:25:03
+python=3.13.7
+platform=Windows-11-10.0.26300-SP0
+cpu_model=Intel64 Family 6 Model 191 Stepping 2, GenuineIntel
+cpu_logical_cores=24
+cpu_physical_cores=16
+ram_gb=15.7
+mongo_version=7.0.50
+lib_flask=3.0.3
+lib_pymongo=4.8.0
+lib_requests=2.32.3
+lib_pandas=2.2.3
+lib_numpy=2.1.1
+lib_scipy=1.14.1
+lib_matplotlib=3.9.2
+lib_psutil=6.0.0
+lib_waitress=n/a

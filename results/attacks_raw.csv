@@ -1,0 +1,157 @@
+config,repeat,attack_id,category,description,success,blocked_by,http_status,elapsed_ms
+none,1,A1,auth_bypass,login password {$ne:null} as admin,1,,200,57.72
+none,1,A2,auth_bypass,"login password {$gt:""""} as admin",1,,200,3.19
+none,1,A3,auth_bypass,login password {$regex} as admin,1,,200,20.89
+none,1,A4,auth_bypass,login both fields {$ne:null},1,,200,28.26
+none,1,B1,data_disclosure,orders owner {$ne:null},1,,200,10.24
+none,1,B2,data_disclosure,orders owner {$regex:.*},1,,200,9.15
+none,1,B3,data_disclosure,orders owner {$in:[...]},1,,200,4.77
+none,1,C1,js_injection,$where tautology,1,,200,202.67
+none,1,C2,js_injection,$where numeric tautology,1,,200,176.73
+none,1,C3,js_injection,error-based probe with a quote character (OWASP WSTG),1,,500,9.02
+none,1,D1,data_destruction,delete_cancelled owner {$ne:null},1,,200,31.27
+none,1,D2,data_destruction,delete_cancelled owner {$regex:.*},1,,200,38.15
+none,1,E1,privilege_escalation,auth bypass as admin then read payments,1,,200,21.38
+none,2,A1,auth_bypass,login password {$ne:null} as admin,1,,200,3.36
+none,2,A2,auth_bypass,"login password {$gt:""""} as admin",1,,200,3.07
+none,2,A3,auth_bypass,login password {$regex} as admin,1,,200,26.11
+none,2,A4,auth_bypass,login both fields {$ne:null},1,,200,3.41
+none,2,B1,data_disclosure,orders owner {$ne:null},1,,200,11.98
+none,2,B2,data_disclosure,orders owner {$regex:.*},1,,200,9.74
+none,2,B3,data_disclosure,orders owner {$in:[...]},1,,200,4.97
+none,2,C1,js_injection,$where tautology,1,,200,209.27
+none,2,C2,js_injection,$where numeric tautology,1,,200,195.0
+none,2,C3,js_injection,error-based probe with a quote character (OWASP WSTG),1,,500,2.61
+none,2,D1,data_destruction,delete_cancelled owner {$ne:null},1,,200,36.27
+none,2,D2,data_destruction,delete_cancelled owner {$regex:.*},1,,200,30.94
+none,2,E1,privilege_escalation,auth bypass as admin then read payments,1,,200,25.97
+none,3,A1,auth_bypass,login password {$ne:null} as admin,1,,200,3.01
+none,3,A2,auth_bypass,"login password {$gt:""""} as admin",1,,200,3.63
+none,3,A3,auth_bypass,login password {$regex} as admin,1,,200,28.9
+none,3,A4,auth_bypass,login both fields {$ne:null},1,,200,10.23
+none,3,B1,data_disclosure,orders owner {$ne:null},1,,200,11.0
+none,3,B2,data_disclosure,orders owner {$regex:.*},1,,200,9.63
+none,3,B3,data_disclosure,orders owner {$in:[...]},1,,200,4.91
+none,3,C1,js_injection,$where tautology,1,,200,176.48
+none,3,C2,js_injection,$where numeric tautology,1,,200,185.92
+none,3,C3,js_injection,error-based probe with a quote character (OWASP WSTG),1,,500,3.86
+none,3,D1,data_destruction,delete_cancelled owner {$ne:null},1,,200,32.1
+none,3,D2,data_destruction,delete_cancelled owner {$regex:.*},1,,200,31.21
+none,3,E1,privilege_escalation,auth bypass as admin then read payments,1,,200,4.69
+rbac,1,A1,auth_bypass,login password {$ne:null} as admin,1,,200,58.55
+rbac,1,A2,auth_bypass,"login password {$gt:""""} as admin",1,,200,24.68
+rbac,1,A3,auth_bypass,login password {$regex} as admin,1,,200,14.06
+rbac,1,A4,auth_bypass,login both fields {$ne:null},1,,200,15.78
+rbac,1,B1,data_disclosure,orders owner {$ne:null},1,,200,9.2
+rbac,1,B2,data_disclosure,orders owner {$regex:.*},1,,200,8.59
+rbac,1,B3,data_disclosure,orders owner {$in:[...]},1,,200,4.03
+rbac,1,C1,js_injection,$where tautology,1,,200,205.15
+rbac,1,C2,js_injection,$where numeric tautology,1,,200,174.32
+rbac,1,C3,js_injection,error-based probe with a quote character (OWASP WSTG),1,,500,3.65
+rbac,1,D1,data_destruction,delete_cancelled owner {$ne:null},0,rbac,403,3.29
+rbac,1,D2,data_destruction,delete_cancelled owner {$regex:.*},0,rbac,403,2.5
+rbac,1,E1,privilege_escalation,auth bypass as admin then read payments,1,,200,78.84
+rbac,2,A1,auth_bypass,login password {$ne:null} as admin,1,,200,18.1
+rbac,2,A2,auth_bypass,"login password {$gt:""""} as admin",1,,200,2.39
+rbac,2,A3,auth_bypass,login password {$regex} as admin,1,,200,2.13
+rbac,2,A4,auth_bypass,login both fields {$ne:null},1,,200,2.31
+rbac,2,B1,data_disclosure,orders owner {$ne:null},1,,200,12.72
+rbac,2,B2,data_disclosure,orders owner {$regex:.*},1,,200,11.48
+rbac,2,B3,data_disclosure,orders owner {$in:[...]},1,,200,4.67
+rbac,2,C1,js_injection,$where tautology,1,,200,172.75
+rbac,2,C2,js_injection,$where numeric tautology,1,,200,171.83
+rbac,2,C3,js_injection,error-based probe with a quote character (OWASP WSTG),1,,500,2.6
+rbac,2,D1,data_destruction,delete_cancelled owner {$ne:null},0,rbac,403,2.98
+rbac,2,D2,data_destruction,delete_cancelled owner {$regex:.*},0,rbac,403,2.61
+rbac,2,E1,privilege_escalation,auth bypass as admin then read payments,1,,200,23.56
+rbac,3,A1,auth_bypass,login password {$ne:null} as admin,1,,200,26.26
+rbac,3,A2,auth_bypass,"login password {$gt:""""} as admin",1,,200,15.47
+rbac,3,A3,auth_bypass,login password {$regex} as admin,1,,200,15.85
+rbac,3,A4,auth_bypass,login both fields {$ne:null},1,,200,4.7
+rbac,3,B1,data_disclosure,orders owner {$ne:null},1,,200,7.71
+rbac,3,B2,data_disclosure,orders owner {$regex:.*},1,,200,8.32
+rbac,3,B3,data_disclosure,orders owner {$in:[...]},1,,200,4.15
+rbac,3,C1,js_injection,$where tautology,1,,200,167.19
+rbac,3,C2,js_injection,$where numeric tautology,1,,200,183.46
+rbac,3,C3,js_injection,error-based probe with a quote character (OWASP WSTG),1,,500,5.96
+rbac,3,D1,data_destruction,delete_cancelled owner {$ne:null},0,rbac,403,2.7
+rbac,3,D2,data_destruction,delete_cancelled owner {$regex:.*},0,rbac,403,2.21
+rbac,3,E1,privilege_escalation,auth bypass as admin then read payments,1,,200,26.99
+validation,1,A1,auth_bypass,login password {$ne:null} as admin,0,validation,400,22.04
+validation,1,A2,auth_bypass,"login password {$gt:""""} as admin",0,validation,400,1.44
+validation,1,A3,auth_bypass,login password {$regex} as admin,0,validation,400,1.26
+validation,1,A4,auth_bypass,login both fields {$ne:null},0,validation,400,1.23
+validation,1,B1,data_disclosure,orders owner {$ne:null},0,validation,400,0.98
+validation,1,B2,data_disclosure,orders owner {$regex:.*},0,validation,400,1.04
+validation,1,B3,data_disclosure,orders owner {$in:[...]},0,validation,400,1.61
+validation,1,C1,js_injection,$where tautology,0,validation,400,1.2
+validation,1,C2,js_injection,$where numeric tautology,0,validation,400,2.09
+validation,1,C3,js_injection,error-based probe with a quote character (OWASP WSTG),0,validation,400,1.6
+validation,1,D1,data_destruction,delete_cancelled owner {$ne:null},0,validation,400,1.14
+validation,1,D2,data_destruction,delete_cancelled owner {$regex:.*},0,validation,400,1.02
+validation,1,E1,privilege_escalation,auth bypass as admin then read payments,0,validation,400,1.41
+validation,2,A1,auth_bypass,login password {$ne:null} as admin,0,validation,400,1.31
+validation,2,A2,auth_bypass,"login password {$gt:""""} as admin",0,validation,400,1.18
+validation,2,A3,auth_bypass,login password {$regex} as admin,0,validation,400,1.12
+validation,2,A4,auth_bypass,login both fields {$ne:null},0,validation,400,1.04
+validation,2,B1,data_disclosure,orders owner {$ne:null},0,validation,400,1.29
+validation,2,B2,data_disclosure,orders owner {$regex:.*},0,validation,400,0.87
+validation,2,B3,data_disclosure,orders owner {$in:[...]},0,validation,400,1.02
+validation,2,C1,js_injection,$where tautology,0,validation,400,0.98
+validation,2,C2,js_injection,$where numeric tautology,0,validation,400,1.46
+validation,2,C3,js_injection,error-based probe with a quote character (OWASP WSTG),0,validation,400,1.27
+validation,2,D1,data_destruction,delete_cancelled owner {$ne:null},0,validation,400,1.22
+validation,2,D2,data_destruction,delete_cancelled owner {$regex:.*},0,validation,400,1.2
+validation,2,E1,privilege_escalation,auth bypass as admin then read payments,0,validation,400,21.9
+validation,3,A1,auth_bypass,login password {$ne:null} as admin,0,validation,400,1.22
+validation,3,A2,auth_bypass,"login password {$gt:""""} as admin",0,validation,400,15.44
+validation,3,A3,auth_bypass,login password {$regex} as admin,0,validation,400,1.62
+validation,3,A4,auth_bypass,login both fields {$ne:null},0,validation,400,14.43
+validation,3,B1,data_disclosure,orders owner {$ne:null},0,validation,400,1.28
+validation,3,B2,data_disclosure,orders owner {$regex:.*},0,validation,400,0.97
+validation,3,B3,data_disclosure,orders owner {$in:[...]},0,validation,400,1.06
+validation,3,C1,js_injection,$where tautology,0,validation,400,1.05
+validation,3,C2,js_injection,$where numeric tautology,0,validation,400,1.78
+validation,3,C3,js_injection,error-based probe with a quote character (OWASP WSTG),0,validation,400,1.07
+validation,3,D1,data_destruction,delete_cancelled owner {$ne:null},0,validation,400,1.08
+validation,3,D2,data_destruction,delete_cancelled owner {$regex:.*},0,validation,400,1.26
+validation,3,E1,privilege_escalation,auth bypass as admin then read payments,0,validation,400,13.34
+combined,1,A1,auth_bypass,login password {$ne:null} as admin,0,validation,400,2.89
+combined,1,A2,auth_bypass,"login password {$gt:""""} as admin",0,validation,400,1.68
+combined,1,A3,auth_bypass,login password {$regex} as admin,0,validation,400,1.1
+combined,1,A4,auth_bypass,login both fields {$ne:null},0,validation,400,1.13
+combined,1,B1,data_disclosure,orders owner {$ne:null},0,validation,400,0.95
+combined,1,B2,data_disclosure,orders owner {$regex:.*},0,validation,400,0.85
+combined,1,B3,data_disclosure,orders owner {$in:[...]},0,validation,400,1.08
+combined,1,C1,js_injection,$where tautology,0,validation,400,1.16
+combined,1,C2,js_injection,$where numeric tautology,0,validation,400,1.11
+combined,1,C3,js_injection,error-based probe with a quote character (OWASP WSTG),0,validation,400,1.08
+combined,1,D1,data_destruction,delete_cancelled owner {$ne:null},0,validation,400,1.13
+combined,1,D2,data_destruction,delete_cancelled owner {$regex:.*},0,validation,400,1.35
+combined,1,E1,privilege_escalation,auth bypass as admin then read payments,0,validation,400,1.36
+combined,2,A1,auth_bypass,login password {$ne:null} as admin,0,validation,400,23.0
+combined,2,A2,auth_bypass,"login password {$gt:""""} as admin",0,validation,400,2.19
+combined,2,A3,auth_bypass,login password {$regex} as admin,0,validation,400,1.57
+combined,2,A4,auth_bypass,login both fields {$ne:null},0,validation,400,1.22
+combined,2,B1,data_disclosure,orders owner {$ne:null},0,validation,400,1.31
+combined,2,B2,data_disclosure,orders owner {$regex:.*},0,validation,400,1.09
+combined,2,B3,data_disclosure,orders owner {$in:[...]},0,validation,400,0.93
+combined,2,C1,js_injection,$where tautology,0,validation,400,1.03
+combined,2,C2,js_injection,$where numeric tautology,0,validation,400,1.16
+combined,2,C3,js_injection,error-based probe with a quote character (OWASP WSTG),0,validation,400,1.25
+combined,2,D1,data_destruction,delete_cancelled owner {$ne:null},0,validation,400,1.09
+combined,2,D2,data_destruction,delete_cancelled owner {$regex:.*},0,validation,400,1.26
+combined,2,E1,privilege_escalation,auth bypass as admin then read payments,0,validation,400,1.62
+combined,3,A1,auth_bypass,login password {$ne:null} as admin,0,validation,400,1.29
+combined,3,A2,auth_bypass,"login password {$gt:""""} as admin",0,validation,400,1.16
+combined,3,A3,auth_bypass,login password {$regex} as admin,0,validation,400,1.19
+combined,3,A4,auth_bypass,login both fields {$ne:null},0,validation,400,12.9
+combined,3,B1,data_disclosure,orders owner {$ne:null},0,validation,400,1.06
+combined,3,B2,data_disclosure,orders owner {$regex:.*},0,validation,400,2.15
+combined,3,B3,data_disclosure,orders owner {$in:[...]},0,validation,400,1.82
+combined,3,C1,js_injection,$where tautology,0,validation,400,1.87
+combined,3,C2,js_injection,$where numeric tautology,0,validation,400,1.16
+combined,3,C3,js_injection,error-based probe with a quote character (OWASP WSTG),0,validation,400,1.13
+combined,3,D1,data_destruction,delete_cancelled owner {$ne:null},0,validation,400,1.06
+combined,3,D2,data_destruction,delete_cancelled owner {$regex:.*},0,validation,400,1.1
+combined,3,E1,privilege_escalation,auth bypass as admin then read payments,0,validation,400,1.39

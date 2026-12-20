@@ -1,0 +1,5 @@
+config,attack_success_pct,false_positive_pct
+combined,0.0,14.3
+none,100.0,3.6
+rbac,84.6,3.6
+validation,0.0,14.3
