@@ -38,8 +38,10 @@ randomised configuration order, and paired significance tests (see `docs/METHODO
 
 ```bash
 # Before start,
-python -m venv .venv  #create virtual environment
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+
 # 1. start MongoDB (auth enabled, loopback only)
 docker compose up -d
 
