@@ -82,9 +82,9 @@ The project compares four defence configurations against NoSQL injection attacks
 |---|---|---|
 | Attack success rate (per category) | % | Minimise |
 | False-positive rate | % | Minimise |
-| Mean/ p95 latency| ms | Minimise |
+| Mean latency| ms | Minimise |
+| p95 latency| ms | Minimise |
 | Throughput | requests/s | Maximise |
-| Machine CPU, process memory (when visible) | %, MB | Minimise |
 
 **Performance protocol.** Seeded traffic (40 % order search, 40 % product search, 20 % login), identical for every configuration at a given run index; warm-up before each configuration; the order of configurations is randomised (seeded) in every run; at least 10 runs per cell.
 
