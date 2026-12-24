@@ -88,7 +88,7 @@ The project compares four defence configurations against NoSQL injection attacks
 
 **Performance protocol.** Seeded traffic (40 % order search, 40 % product search, 20 % login), identical for every configuration at a given run index; warm-up before each configuration; the order of configurations is randomised (seeded) in every run; at least 10 runs per cell.
 
-**Statistics (`experiments/stats.py`).** Paired t-test, Wilcoxon signed-rank test, Cohen's *d_z* and a 95 % bootstrap confidence interval of the mean difference for performance. Exact counts with Wilson 95 % intervals and an exact McNemar test against the baseline for security outcomes (low power with 13 attacks; treated as descriptive). Full specification: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
+**Statistics (`experiments/stats.py`).** Paired t-test, Wilcoxon signed-rank test, Cohen's *d_z* and a 95 % bootstrap confidence interval of the mean difference for performance. Exact counts with Wilson 95 % intervals and an exact McNemar test against the baseline for security outcomes (low power with 13 attacks; treated as descriptive). 
 
 ## 5. Repository structure
 
