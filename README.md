@@ -82,9 +82,9 @@ The project compares four defence configurations against NoSQL injection attacks
 |---|---|---|
 | Attack success rate (per category) | % | Minimise |
 | False-positive rate | % | Minimise |
-| Mean latency, p95 latency | ms | Minimise |
+| Mean latency| ms | Minimise |
+| p95 latency | ms | Minimise |
 | Throughput | requests/s | Maximise |
-| Machine CPU, process memory (when visible) | %, MB | Minimise |
 
 **Performance protocol.** Seeded traffic (40 % order search, 40 % product search, 20 % login), identical for every configuration at a given run index; warm-up before each configuration; the order of configurations is randomised (seeded) in every run; at least 10 runs per cell.
 
@@ -209,12 +209,11 @@ All numbers in the report come from the files in `results/` and match the screen
 
 | Configuration | Attacks succeeded (of 13) | False positives (of 28) | Mean latency change vs `none` |
 |---|---|---|---|
-| none | TODO | TODO | – |
-| rbac | TODO | TODO | TODO |
-| validation | TODO | TODO | TODO |
-| combined | TODO | TODO | TODO |
+| none | 13/13 | 3.6% | – |
+| rbac | 11/13 | 3.6% | +0.26% (+0.47 ms, $p > 0.10$) |
+| validation | 0/13 | 14.3% | -0.02% (-0.04 ms, $p > 0.28$) |
+| combined | 0/13 | 14.3% | -0.23% (-0.42 ms, $p > 0.14$) |
 
-The full analysis and discussion are in the project report: **TODO: link or file name**.
 
 ## 12. Reproducibility notes
 
