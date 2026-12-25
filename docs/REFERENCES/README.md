@@ -12,7 +12,7 @@ This document contains a list of references, papers, books, and resources used i
 | 4 | Attention Is All You Need | Ashish Vaswani et al. |
 | 5 | Deep Learning | Ian Goodfellow, Yoshua Bengio, Aaron Courville |
 | 5 | a | b |
-| 5 | a | b |
+| `A Comprehensive Survey and Experimental_Comparison_of_Graph-Based_Approximate_Nearest_Neighbor_Search.pdf` | `wang2021` | Wang et al., survey and experimental comparison of graph-based ANNS (VLDB 2021) |
 | 5 | a | b |
 | 5 | a | b |
 | 5 | a | b |
